@@ -1,0 +1,55 @@
+{
+  "slug": "semester-exe",
+  "title": "SEMESTER.EXE",
+  "tagline": "the unofficial university survival system",
+  "category": "planners",
+  "format": "PDF, 12 pages, A4 and US Letter versions",
+  "price": null,
+  "buyUrl": "",
+  "description": "A write-in planner for deadlines, exams, study sessions, and the weeks when you fall behind. Fill it in on an iPad or print it.",
+  "featured": true,
+  "highlight": {
+    "quote": "Girl… we're behind. But it's fixable.",
+    "text": "File 05 is Academic Damage Control: what got away, what still matters, your first three moves, and who to email."
+  },
+  "inside": [
+    { "number": "01", "title": "Start Here", "description": "Goals in four areas and things I refuse to forget" },
+    { "number": "02", "title": "Command Center", "description": "Six months of big deadlines and important dates" },
+    { "number": "03", "title": "Course Database", "description": "Courses, weekly timetable, attendance log" },
+    { "number": "04", "title": "Deadline Radar", "description": "This week to \"oh no\", assignment tracker, priority grid" },
+    { "number": "05", "title": "Academic Damage Control", "description": "First 3 moves, emergency table" },
+    { "number": "06", "title": "Exam Mode", "description": "Exam planning, grade tracker, syllabus tracker, exam day kit" },
+    { "number": "07", "title": "Enter Study Mode", "description": "20-minute quick save (start, focus, push, wrap)" },
+    { "number": "08", "title": "Weekly Plot", "description": "Monday to Sunday with side quests, two copies included" },
+    { "number": "09", "title": "Projects and Career", "description": "Group project roles, career application archive" },
+    { "number": "10", "title": "System Reset", "description": "Reality check and semester wrapped" }
+  ],
+  "receive": [
+    "12-page PDF planner",
+    "A4 and US Letter versions",
+    "Tap-to-jump links on every page",
+    "Works in any PDF reader, or print it"
+  ],
+  "faq": [
+    {
+      "question": "Can I use it on an iPad?",
+      "answer": "Yes, in a PDF app that supports writing (GoodNotes, Notability). Tap-to-jump links depend on the app."
+    },
+    {
+      "question": "Can I print it?",
+      "answer": "Yes. Print the Weekly Plot page as many times as needed."
+    },
+    {
+      "question": "Can I type into it?",
+      "answer": "No, it is a write-in planner, not an editable template."
+    }
+  ],
+  "images": [
+    { "src": "/products/semester-exe/cover.jpg", "alt": "SEMESTER.EXE planner cover illustration" },
+    { "src": "/products/semester-exe/01-start-here.jpg", "alt": "Preview of page 01, Start Here: goals in four areas and things I refuse to forget" },
+    { "src": "/products/semester-exe/03-course-database.jpg", "alt": "Preview of page 03, Course Database: courses, weekly timetable and attendance log" },
+    { "src": "/products/semester-exe/04-deadline-radar.jpg", "alt": "Preview of page 04, Deadline Radar: assignment tracker and priority grid" },
+    { "src": "/products/semester-exe/05-damage-control.jpg", "alt": "Preview of page 05, Academic Damage Control: first three moves and emergency table" },
+    { "src": "/products/semester-exe/07-study-mode.jpg", "alt": "Preview of page 07, Enter Study Mode: 20-minute quick save" }
+  ]
+}
